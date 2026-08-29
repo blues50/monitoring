@@ -1,0 +1,9 @@
+{
+    "ingestionServerUrl": "https://pulseops-ingest.domain.local",
+
+    // SQL instance name for the local SQL Server being monitored.
+    // Default instance : "."
+    // Named instance   : ".\\INSTANCENAME"  (double backslash required in JSON)
+    // Examples         : ".\\SQLEXPRESS"  or  ".\\PROD"
+    "sqlInstanceName": "."
+}

@@ -1,0 +1,6 @@
+@PulseOps.IngestionServer_HostAddress = http://localhost:5196
+
+GET {{PulseOps.IngestionServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
